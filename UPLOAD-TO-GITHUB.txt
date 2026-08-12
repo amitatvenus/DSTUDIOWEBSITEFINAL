@@ -1,0 +1,15 @@
+D'STUDIO WEBSITE - GITHUB + VERCEL READY
+
+1. Extract this ZIP on your computer.
+2. Open your GitHub repository.
+3. Remove the previous broken repository files, or use a new empty repository.
+4. Upload ALL extracted files and folders. Do not upload the ZIP itself.
+5. Confirm package.json, vercel.json, app, and public are visible at repository root.
+6. In Vercel, import that GitHub repository.
+7. Framework Preset: Next.js
+8. Root Directory: leave blank (repository root)
+9. Build Command: npm run build
+10. Output Directory: leave blank
+11. Deploy.
+
+The permanent Quick Access files are included under public/resources.

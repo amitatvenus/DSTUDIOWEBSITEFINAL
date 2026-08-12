@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "updated": "2026-08-12",
+  "resources": [
+    { "category": "Department Mission", "name": "Department Mission.pdf", "path": "/resources/department-mission.pdf", "type": "application/pdf" },
+    { "category": "SOPs", "name": "SOPs.pdf", "path": "/resources/sops.pdf", "type": "application/pdf" },
+    { "category": "Organogram", "name": "Organogram.pdf", "path": "/resources/organogram.pdf", "type": "application/pdf" },
+    { "category": "EP Rates", "name": "EP Rates.png", "path": "/resources/ep-rates.png", "type": "image/png" },
+    { "category": "Assets Gallery — Brand Logos", "name": "Venus Emblem.zip", "path": "/resources/venus-emblem.zip", "type": "application/zip", "items": 3 }
+  ]
+}

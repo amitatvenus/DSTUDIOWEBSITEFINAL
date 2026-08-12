@@ -1,0 +1,6 @@
+<svg width="344" height="84" viewBox="0 0 344 84" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="2" width="80" height="80" rx="20" fill="#191A2A"/>
+  <path d="M23 20H42C58 20 68 29 68 42C68 55 58 64 42 64H23V20ZM40 53C49 53 55 49 55 42C55 35 49 31 40 31H36V53H40Z" fill="#F8F5EF"/>
+  <circle cx="68" cy="17" r="8" fill="#D94E2B"/>
+  <text x="100" y="52" fill="#11111B" font-family="Montserrat,Arial,sans-serif" font-size="39" font-weight="750" letter-spacing="-1.5">D’Studio</text>
+</svg>
